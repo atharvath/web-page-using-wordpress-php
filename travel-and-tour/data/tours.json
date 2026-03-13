@@ -1,0 +1,68 @@
+[
+    {
+        "id": 1,
+        "name": "Paris City Experience",
+        "destination": "Paris, France",
+        "duration": "5 days",
+        "price": 1299,
+        "image": "https:\/\/images.unsplash.com\/photo-1499856871957-5b06b934db16?w=600&h=400&fit=crop",
+        "description": "Experience the magic of Paris with guided tours of Eiffel Tower, Louvre Museum, and Seine River cruise.",
+        "rating": 4.8,
+        "reviews": 127
+    },
+    {
+        "id": 2,
+        "name": "Bali Beach Resort",
+        "destination": "Bali, Indonesia",
+        "duration": "7 days",
+        "price": 899,
+        "image": "https:\/\/images.unsplash.com\/photo-1433086720902-d80dbb4fc842?w=600&h=400&fit=crop",
+        "description": "Relax on pristine beaches, explore ancient temples, and enjoy water sports in tropical paradise.",
+        "rating": 4.9,
+        "reviews": 245
+    },
+    {
+        "id": 3,
+        "name": "Swiss Alpine Adventure",
+        "destination": "Switzerland",
+        "duration": "6 days",
+        "price": 1599,
+        "image": "https:\/\/images.unsplash.com\/photo-1531366936337-7c912a4589a7?w=600&h=400&fit=crop",
+        "description": "Mountain hiking, scenic trains, and charming villages in the heart of the Alps.",
+        "rating": 4.7,
+        "reviews": 189
+    },
+    {
+        "id": 4,
+        "name": "Tokyo Cultural Tour",
+        "destination": "Tokyo, Japan",
+        "duration": "5 days",
+        "price": 1199,
+        "image": "https:\/\/images.unsplash.com\/photo-1540959375944-7049f642e9a1?w=600&h=400&fit=crop",
+        "description": "Explore temples, gardens, modern technology, and traditional Japanese culture.",
+        "rating": 4.8,
+        "reviews": 198
+    },
+    {
+        "id": 5,
+        "name": "New York City Grand Tour",
+        "destination": "New York, USA",
+        "duration": "4 days",
+        "price": 799,
+        "image": "https:\/\/images.unsplash.com\/photo-1496442226666-8d4d0e62e6e9?w=600&h=400&fit=crop",
+        "description": "Must-see attractions including Times Square, Central Park, Statue of Liberty and Broadway shows.",
+        "rating": 4.6,
+        "reviews": 312
+    },
+    {
+        "id": 6,
+        "name": "Dubai Luxury Escape",
+        "destination": "Dubai, UAE",
+        "duration": "5 days",
+        "price": 1499,
+        "image": "https:\/\/images.unsplash.com\/photo-1512453694467-b4b0103cb5df?w=600&h=400&fit=crop",
+        "description": "Luxury shopping, desert safari, modern skyscrapers, and pristine beaches.",
+        "rating": 4.9,
+        "reviews": 156
+    }
+]
